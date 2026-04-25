@@ -1,0 +1,9 @@
+A Database Management System (DBMS) is software that allows users to store, manage, and retrieve data efficiently. Instead of storing data in files manually, DBMS provides a structured way to organize information using tables, schemas, and relationships. It acts as an interface between users and the database, ensuring that data is handled properly.
+
+DBMS eliminates problems found in traditional file systems, such as data redundancy, inconsistency, and difficulty in accessing data. It centralizes data storage, making it easier to update and maintain. Multiple users can access the same data simultaneously without conflicts due to built-in control mechanisms.
+
+Another important role of DBMS is maintaining data integrity and security. It ensures that only authorized users can access or modify data. Constraints and rules are applied to maintain accuracy, such as ensuring unique values for primary keys or valid data types.
+
+DBMS supports powerful query languages like SQL, allowing users to perform complex operations like filtering, joining, and aggregating data. This makes data analysis much faster compared to manual processing. It also provides backup and recovery features to prevent data loss.
+
+Examples of DBMS include MySQL, Oracle Database, PostgreSQL, and MongoDB. These systems are widely used in real-world applications like banking, e-commerce, and social media platforms.
